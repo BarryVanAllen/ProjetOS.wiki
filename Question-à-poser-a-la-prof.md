@@ -4,4 +4,8 @@
 
 
 4. Quoi min pour avoir 10/20 (je stress bcp et j'aimerais bien savoir si on va réussir)
+-> réponse : la gestion des fichier avec un triage des meilleurs pilotes
+             la mémoire partagé
+             l'affichage correct
+
 
